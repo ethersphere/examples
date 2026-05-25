@@ -1,0 +1,14 @@
+{
+  "name": "upload-and-download",
+  "version": "1.0.0",
+  "description": "Example scripts for the Upload and Download guide — demonstrates single-file upload/download and directory upload/download.",
+  "type": "module",
+  "scripts": {
+    "script:01": "node script-01.js",
+    "script:02": "node script-02.js"
+  },
+  "dependencies": {
+    "@ethersphere/bee-js": "^9.1.1",
+    "dotenv": "^16.4.7"
+  }
+}

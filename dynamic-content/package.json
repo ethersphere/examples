@@ -3,6 +3,11 @@
   "version": "1.0.0",
   "description": "Example scripts for the Dynamic Content guide — demonstrates immutability, feeds, and feed manifests.",
   "type": "module",
+  "scripts": {
+    "script:01": "node script-01.js",
+    "script:02": "node script-02.js",
+    "script:03": "node script-03.js"
+  },
   "dependencies": {
     "@ethersphere/bee-js": "^9.1.1",
     "dotenv": "^16.4.7"
