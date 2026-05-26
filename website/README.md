@@ -1,14 +1,30 @@
-# Swarm + ENS Starter
+# Website (Host a Webpage)
 
-This is a minimal static website intended as a starting point for hosting content on Swarm and resolving it through an ENS name.
+Companion code for the [**Host a Webpage**](https://docs.ethswarm.org/docs/develop/host-your-website) guide. A minimal static website with an `upload.js` that uploads the site to Swarm and publishes the resulting reference to a feed (so your URL stays stable across re-uploads).
 
-For detailed instructions on how to upload and configure ENS, see the Bee documentation.
+## What it does
 
-## Files
+- `site/` contains the static files to upload (`index.html`, `404.html`, `styles.css`, `robots.txt`, `favicon.svg`)
+- `upload.js` uploads `site/` to Swarm and publishes the result as a feed entry
 
-- `index.html` — main landing page
-- `404.html` — error page displayed when content is not found
-- `styles.css` — minimal styling
-- `robots.txt` — default robots configuration
-- `favicon.svg` — site icon
+## Setup
 
+```bash
+npm install
+cp .env.example .env
+# Fill in BEE_URL, BATCH_ID, and PUBLISHER_KEY in .env
+```
+
+## Run
+
+```bash
+npm run upload
+```
+
+You'll get two hashes: the website Swarm hash and a feed manifest hash. Open the feed manifest URL (`http://localhost:1633/bzz/<FEED_MANIFEST>/`) in your browser, or use the feed manifest as your ENS content hash.
+
+## Requirements
+
+- A running Bee node (default: `http://localhost:1633`)
+- A funded **immutable** postage stamp batch (mutable batches break feeds when they fill up)
+- Node.js 18+
