@@ -1,13 +1,16 @@
 {
     "name": "swarm-routing",
     "version": "1.0.0",
+    "type": "module",
     "scripts": {
         "start": "vite",
         "build": "vite build --base=./",
-        "check": "tsc --noEmit"
+        "check": "tsc --noEmit",
+        "upload": "node upload.js"
     },
     "license": "ISC",
     "dependencies": {
+        "dotenv": "^16.4.7",
         "@ethersphere/bee-js": "^9.8.1",
         "react": "^19.1.1",
         "react-dom": "^19.1.1",

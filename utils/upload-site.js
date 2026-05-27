@@ -1,7 +1,4 @@
-import dotenv from "dotenv";
 import { Bee, NULL_TOPIC, PrivateKey } from "@ethersphere/bee-js";
-
-dotenv.config();
 
 export async function uploadToSwarm() {
   const bee = new Bee(process.env.BEE_URL);
