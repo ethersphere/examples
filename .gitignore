@@ -1,0 +1,4 @@
+.env
+simple-blog/config.json
+simple-blog/posts.json
+simple-blog/site/
