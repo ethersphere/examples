@@ -9,7 +9,7 @@
     "read": "node read.js"
   },
   "dependencies": {
-    "@ethersphere/bee-js": "^9.1.1",
+    "@ethersphere/bee-js": "^14.0.0",
     "dotenv": "^16.4.7"
   }
 }

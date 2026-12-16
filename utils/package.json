@@ -11,7 +11,7 @@
   "author": "",
   "license": "ISC",
   "dependencies": {
-    "@ethersphere/bee-js": "^10.1.1",
+    "@ethersphere/bee-js": "^14.0.0",
     "dotenv": "^17.2.3"
   }
 }
